@@ -11,7 +11,9 @@
    "t": "Claude Opus 5.6 va Sonnet 5.6 chiqdi, narx o'zgarmadi",
    "d": "Ikkala model kod yozish, tahlil va dizaynda ancha kuchliroq. Opus 5.6 narxi $4 / $20, Sonnet 5.6 narxi $2 / $10 (1 million token). Bepul tarifda Sonnet 5.6 standart model.",
    "x": "Telegram botingizdagi bitta murakkab qismni, masalan buyurtma oqimini, Sonnet 5.6 ga ko'rsatib, xatolar va yaxshilash yo'llarini so'rang.",
-   "u": "https://www.anthropic.com/news/claude-opus-5-6"
+   "u": "https://www.anthropic.com/news/claude-opus-5-6",
+   "w": 1000,
+   "h": 527
   },
   {
    "id": "2026-12-18-gemini-helium",
@@ -23,7 +25,9 @@
    "t": "Gemini Helium: tezroq va 40% kam token ishlatadi",
    "d": "Ko'p so'rovli ishlar uchun yangi model. Hydrogen darajasidagi natijani ancha kam token bilan beradi, kodlashda 2 baravargacha tez. Narx $1.50 / $7.50, kontekst 1 million token.",
    "x": "Mijoz savollariga javob beradigan botingizda Helium API ni ulab, 1000 ta so'rov narxini hozirgi modelingiz bilan solishtiring.",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "w": 1000,
+   "h": 546
   },
   {
    "id": "2026-12-17-mistral-5",
@@ -35,7 +39,9 @@
    "t": "Mistral 5 Nano va Flash: juda arzon ochiq modellar",
    "d": "NVIDIA bilan qilingan ikkita ochiq vaznli model, hozircha sinov versiyasi. Nano bitta GPU'da ishlaydi. API narxi: Flash $0.21 / $0.60, Nano $0.105 / $0.30.",
    "x": "OpenRouter orqali Mistral 5 Flash ni ulab, botdagi tarjima va matnni qisqartirish vazifalarida sifat va narxni tekshiring.",
-   "u": "https://mistral.ai/fr/news/mistral-5/"
+   "u": "https://mistral.ai/fr/news/mistral-5/",
+   "w": 1000,
+   "h": 600
   },
   {
    "id": "2026-12-16-meta-muse-video-2",
@@ -59,7 +65,9 @@
    "t": "GPT-6.3 Astra video va audioni o'zi tushunadi",
    "d": "OpenAI'ning yangi flagman modeli kod, professional ish va dizayn uchun. Videoni to'g'ridan-to'g'ri ko'radi va Codex'da bitta vazifa ustida soatlab ishlaydi. Narx $8 / $40.",
    "x": "Tayyor reels videongizni yuklab, birinchi 3 soniyadagi hook qanchalik ushlab qolishini baholashni so'rang.",
-   "u": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   "u": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "w": 1000,
+   "h": 562
   },
   {
    "id": "2026-12-10-claude-duet",
@@ -71,7 +79,9 @@
    "t": "Claude Duet endi kutish ro'yxatisiz ochiq",
    "d": "Pochta va kalendarni kuzatib, vazifalarni o'zi oladigan va qoralama tayyorlaydigan ish agenti. 150 dan ortiq mamlakatda Pro, Max, Ultra va Team obunachilari uchun.",
    "x": "Bir hafta mijozlar bilan yozishmalarni Duet'ga berib, javob qoralamalarini o'zingiz tekshirib yuboring.",
-   "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+   "u": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "w": 1000,
+   "h": 525
   },
   {
    "id": "2026-12-09-midjourney-v9",
@@ -95,7 +105,9 @@
    "t": "Nano Banana 3 rasmni qatlamlarga ajratadi",
    "d": "Bitta obyektni tanlab tahrirlaydi, rasmni fon, obyekt va matnga ajratadi, shaffof fon beradi, 8K gacha kattalashtiradi. Gemini ilovasida hammaga ochiq.",
    "x": "Do'kon mahsuloti rasmining fonini olib tashlab, ustidagi yozuvni o'zbekchaga tarjima qilishni so'rang.",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "w": 1000,
+   "h": 562
   },
   {
    "id": "2026-12-04-qwen4",
@@ -107,7 +119,9 @@
    "t": "Qwen4: bepul model o'z kompyuteringizda ishlaydi",
    "d": "Apache-2.0 litsenziyali ochiq model matn, rasm va videoni tushunadi, kontekst 1 million token. Siqilgan Q4 versiyasi 32 GB xotirali Mac'da ishlaydi.",
    "x": "Qwen4 ni llama.cpp bilan serveringizda ishga tushirib, ma'lumot tashqariga chiqmaydigan ichki yordamchi bot qiling.",
-   "u": "https://huggingface.co/blog/qwen4"
+   "u": "https://huggingface.co/blog/qwen4",
+   "w": 1000,
+   "h": 540
   },
   {
    "id": "2026-12-02-gemini-4-live",
@@ -119,7 +133,9 @@
    "t": "Gemini 4 Live 70 dan ortiq tilda jonli tarjima qiladi",
    "d": "Ovozli model avvalgisidan 3 baravardan tez javob beradi. Live Translate Google Translate ilovasida (Android, iOS) istalgan quloqchin bilan jonli nutqni tarjima qiladi.",
    "x": "Translate ilovasida jonli tarjimani yoqib, chet ellik mijoz bilan qisqa suhbatni sinang. O'zbek tili ro'yxatda borligini tekshiring.",
-   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+   "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "w": 1000,
+   "h": 562
   },
   {
    "id": "2026-12-02-post-quantum",
@@ -143,7 +159,9 @@
    "t": "Workspace MCP serverlari: agentlar Gmail va Sheets'ga rasmiy ulanadi",
    "d": "AI agentlar Gmail, Drive, Docs, Sheets, Calendar va boshqalarga rasmiy MCP serverlar orqali ulanadi. 2027-yil 1-fevraldan agentlar REST API o'rniga MCP yoki CLI ishlatishi kerak.",
    "x": "Claude Code'ni Google Sheets MCP serveriga ulab, bot buyurtmalarini jadvalga avtomatik yozishni sinab ko'ring.",
-   "u": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+   "u": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+   "w": 1000,
+   "h": 148
   }
  ]
 }

@@ -27,7 +27,7 @@
   const card = i => {
     const img = safeImg(i.img), url = safeUrl(i.u);
     const top = img
-      ? `<figure><img src="${esc(img)}" alt="${esc(i.t)}" loading="lazy" decoding="async"></figure>`
+      ? `<figure><img src="${esc(img)}" alt="${esc(i.t)}"${i.w && i.h ? ` width="${+i.w}" height="${+i.h}"` : ""} loading="lazy" decoding="async"></figure>`
       : `<div class="ph" aria-hidden="true"><b>${esc(i.co)}</b><i>✦</i></div>`;
     return `<article>
 ${top}

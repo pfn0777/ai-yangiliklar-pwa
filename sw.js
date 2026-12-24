@@ -1,5 +1,5 @@
 // AI yangiliklari service worker
-const VERSION = "v1-2026-12-24";
+const VERSION = "v2-2026-12-24";
 const SHELL = `shell-${VERSION}`;
 const DATA = "data";
 const IMAGES = "images";
@@ -88,11 +88,13 @@ self.addEventListener("fetch", e => {
   // app shell: cache first, refresh in background
   e.respondWith((async () => {
     const cache = await caches.open(SHELL);
-    const key = req.mode === "navigate" ? "index.html" : req;
-    const cached = await cache.match(key, { ignoreSearch: req.mode === "navigate" });
+    const scopePath = new URL(self.registration.scope).pathname;
+    const isPage = req.mode === "navigate" && (path === scopePath || path === scopePath + "index.html");
+    const key = isPage ? "index.html" : req;
+    const cached = await cache.match(key, { ignoreSearch: isPage });
     const network = fetch(req).then(res => { if (res.ok) cache.put(key, res.clone()); return res; }).catch(() => null);
     if (cached) { e.waitUntil(network); return cached; }
     const res = await network;
-    return res || (await cache.match("index.html")) || Response.error();
+    return res || (isPage ? await cache.match("index.html") : null) || Response.error();
   })());
 });

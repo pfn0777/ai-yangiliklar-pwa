@@ -39,6 +39,12 @@ def main():
     data = json.load(open(NEWS, encoding="utf-8"))
     by_id = {i["id"]: i for i in data.get("items", [])}
     for i in new:
+        if i["img"]:
+            try:
+                from PIL import Image
+                i["w"], i["h"] = Image.open(os.path.join(ROOT, i["img"])).size
+            except Exception:
+                pass
         by_id[i["id"]] = i
     items = sorted(by_id.values(), key=lambda i: (i["date"], i["id"]), reverse=True)[:MAX_ITEMS]
     tz = datetime.timezone(datetime.timedelta(hours=5))
