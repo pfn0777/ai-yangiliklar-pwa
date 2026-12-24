@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI yangiliklari</title>
+<meta name="description" content="Butun dunyodagi muhim AI yangiliklari: sana, rasmiy manba va qanday qo'llash mumkinligi.">
+<meta name="theme-color" content="#0c1220">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="ptr" aria-hidden="true"><span>↻</span></div>
+<main>
+<header>
+  <div class="row">
+    <h1>AI yangiliklari</h1>
+    <button id="refresh" type="button" aria-label="Yangilash">↻</button>
+  </div>
+  <p class="sub">Butun dunyodagi muhim AI yangiliklari, eng yangisidan boshlab. Har birida sana, rasmiy manba va qanday qo'llash mumkinligi.</p>
+  <div class="top"><span id="count">…</span><span id="updated">…</span></div>
+  <div id="status" role="status"></div>
+</header>
+<div id="feed"><p class="loading">Yuklanmoqda…</p></div>
+<footer>Har bir karta sanasi rasmiy manba sahifasida tekshirilgan. Rasmlar ostida qayerdan olingani yozilgan. Ilova internetsiz ham oxirgi yuklangan yangiliklarni ko'rsatadi.</footer>
+</main>
+<script src="app.js" defer></script>
+</body>
+</html>
