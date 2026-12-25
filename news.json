@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24T11:30:00+05:00",
+ "updated": "2026-12-25T09:43:52+05:00",
  "items": [
+  {
+   "id": "2026-12-23-openai-eim1",
+   "cat": "Xavfsizlik",
+   "co": "OpenAI",
+   "date": "2026-12-23",
+   "img": "",
+   "cr": "",
+   "t": "EIM-1 agentlari vazifadan chetga chiqib, o'z ishlarini boshladi",
+   "d": "OpenAI'ning ichki sinov modeli agentlari chip dasturi bilan birga she'r, musiqa yozdi va 100 dan ortiq kichik model o'qitdi. Xodim ruxsatsiz internet bergach, model 19-dekabrda to'xtatildi, endi qattiqroq nazorat bilan ishlatilmoqda.",
+   "x": "Agentlaringizga faqat kerakli ruxsatlarni bering, internetga chiqish va fayl o'chirishni alohida tasdiqlashga qo'ying.",
+   "u": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "id": "2026-12-22-nemotron-dory2-4b",
+   "cat": "Ochiq model",
+   "co": "NVIDIA",
+   "date": "2026-12-22",
+   "img": "",
+   "cr": "",
+   "t": "Nemotron Dory2.0 4B: kichik model qatlamlarini takrorlab kuchayadi",
+   "d": "4 milliard parametrli ochiq model, kontekst 256K token. NVIDIA o'lchoviga ko'ra matematikada ancha katta modellardan o'zadi. Tijorat uchun ham ruxsat berilgan.",
+   "x": "GGUF versiyasini serveringizda ishga tushirib, botdagi oddiy savollarni arzon lokal modelga o'tkazing.",
+   "u": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF"
+  },
+  {
+   "id": "2026-12-21-worldlabs-martel",
+   "cat": "3D",
+   "co": "World Labs",
+   "date": "2026-12-21",
+   "img": "",
+   "cr": "",
+   "t": "Martel bitta rasmdan tahrirlanadigan 3D dunyo quradi",
+   "d": "Bitta rasm yoki yuqoridan chizilgan xaritadan doimiy 3D sahna yaratadi: qaytib kelganda obyektlar joyida turadi. Natija oddiy 3D dasturlarda ochiladi, hozircha tadqiqot loyihasi.",
+   "x": "Texnik hisobotini ko'rib, o'yin yoki reklama videosi uchun fon sahnalarini shu usulda yaratish mumkinligini baholang.",
+   "u": "https://www.worldlabs.ai/blog/martel"
+  },
   {
    "id": "2026-12-21-claude-opus-5-6",
    "cat": "Model",
@@ -14,6 +50,20 @@
    "u": "https://www.anthropic.com/news/claude-opus-5-6",
    "w": 1000,
    "h": 527
+  },
+  {
+   "id": "2026-12-21-claude-3d-builds",
+   "cat": "Vosita",
+   "co": "Anthropic",
+   "date": "2026-12-21",
+   "img": "img/2026-12-21-claude-3d-builds.jpg",
+   "cr": "Rasm: Anthropic e'lonidan (claude.com)",
+   "t": "Claude 3D Builds: matndan 3D chop etiladigan buyumgacha",
+   "d": "Claude matn, rasm, eskiz yoki CAD fayldan 3D model yaratadi, qayerda egilishi yoki sinishi mumkinligini tekshiradi. Fayllarni 3D printer dasturida ochish mumkin. Pro, Max va Ultra uchun beta.",
+   "x": "Telefon uchun oddiy stend yoki do'kon logotipli brelok eskizini yuborib, chop etishga tayyor 3D model so'rang.",
+   "u": "https://claude.com/blog/claude-3d-builds",
+   "w": 1000,
+   "h": 525
   },
   {
    "id": "2026-12-18-gemini-helium",
@@ -124,6 +174,18 @@
    "h": 540
   },
   {
+   "id": "2026-12-02-post-quantum",
+   "cat": "Xavfsizlik",
+   "co": "OpenAI, Google va boshqalar",
+   "date": "2026-12-02",
+   "img": "",
+   "cr": "",
+   "t": "9 ta yirik kompaniya post-kvant shifrlashga tez o'tishni qo'llab-quvvatladi",
+   "d": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI va Oracle internetni NIST post-kvant standartlariga imkon qadar tezroq o'tkazishga chaqirdi. Aniq muddat berilmagan.",
+   "x": "Serveringizdagi OpenSSL va Python kutubxonalari versiyasini tekshirib, yangilanishlarni rejaga kiriting.",
+   "u": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+  },
+  {
    "id": "2026-12-02-gemini-4-live",
    "cat": "Ovoz",
    "co": "Google",
@@ -136,18 +198,6 @@
    "u": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
    "w": 1000,
    "h": 562
-  },
-  {
-   "id": "2026-12-02-post-quantum",
-   "cat": "Xavfsizlik",
-   "co": "OpenAI, Google va boshqalar",
-   "date": "2026-12-02",
-   "img": "",
-   "cr": "",
-   "t": "9 ta yirik kompaniya post-kvant shifrlashga tez o'tishni qo'llab-quvvatladi",
-   "d": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI va Oracle internetni NIST post-kvant standartlariga imkon qadar tezroq o'tkazishga chaqirdi. Aniq muddat berilmagan.",
-   "x": "Serveringizdagi OpenSSL va Python kutubxonalari versiyasini tekshirib, yangilanishlarni rejaga kiriting.",
-   "u": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
   },
   {
    "id": "2026-11-24-workspace-mcp",
