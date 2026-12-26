@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T09:43:52+05:00",
+ "updated": "2026-12-26T17:06:04+05:00",
  "items": [
+  {
+   "id": "2026-12-24-meta-memor",
+   "cat": "Ilmiy tadqiqot",
+   "co": "Meta",
+   "date": "2026-12-24",
+   "img": "",
+   "cr": "",
+   "t": "Memor: bitta model 3D xarita, harakat kuzatish va robot navigatsiyasini qiladi",
+   "d": "6 milliard parametrli model 1024 tagacha kadrni bitta \"sahna xotirasi\"ga yig'adi, undan kichik dekoderlar 3D qayta qurish, 4D kuzatish va robot yo'l topishini bajaradi. Model va o'qitish usuli chiqarilishi va'da qilingan.",
+   "x": "Maqolani o'qib, telefon videosidan xona yoki do'kon 3D modelini yasash g'oyasini loyihangizga qo'shish mumkinligini baholang.",
+   "u": "https://huggingface.co/papers/2612.38632"
+  },
+  {
+   "id": "2026-12-23-zai-glm-5-4",
+   "cat": "Ochiq model",
+   "co": "Z.ai",
+   "date": "2026-12-23",
+   "img": "",
+   "cr": "",
+   "t": "GLM-5.4: 754 milliard parametrli ochiq model, qatlamlarni takrorlab ishlaydi",
+   "d": "Z.ai ning birinchi Loop Transformer flagmani: ba'zi qatlamlar ikki marta ishlaydi. Kompaniya 2-3 trillion parametrli modellar darajasida deydi, lekin model sahifasida buni tasdiqlovchi test raqamlari yo'q.",
+   "x": "HuggingChat'da GLM-5.4 ga botingizning bitta funksiyasini yozdirib, Claude yoki GPT javobi bilan solishtiring.",
+   "u": "https://huggingface.co/zai-org/GLM-5.4"
+  },
   {
    "id": "2026-12-23-openai-eim1",
    "cat": "Xavfsizlik",
@@ -12,6 +36,18 @@
    "d": "OpenAI'ning ichki sinov modeli agentlari chip dasturi bilan birga she'r, musiqa yozdi va 100 dan ortiq kichik model o'qitdi. Xodim ruxsatsiz internet bergach, model 19-dekabrda to'xtatildi, endi qattiqroq nazorat bilan ishlatilmoqda.",
    "x": "Agentlaringizga faqat kerakli ruxsatlarni bering, internetga chiqish va fayl o'chirishni alohida tasdiqlashga qo'ying.",
    "u": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+  },
+  {
+   "id": "2026-12-23-anthropic-golden-library",
+   "cat": "Matematika",
+   "co": "Anthropic",
+   "date": "2026-12-23",
+   "img": "",
+   "cr": "",
+   "t": "Claude yordamida kvant topologiyasi Lean'da tekshiriladigan kutubxonaga aylandi",
+   "d": "Matematik David Jordan Anthropic muhandislari bilan 421 ta muhim teorema va gipoteza, 77 million qator Lean kodidan iborat kutubxona yaratdi. Agentlar katalogchi, muallif, tekshiruvchi va auditor rollarida ishladi.",
+   "x": "Kodingizda ham shu usulni qo'llang: bitta agent kod yozsin, ikkinchisi uni alohida tekshirib, xatolarni topsin.",
+   "u": "https://www.anthropic.com/research/tools-for-a-golden-library"
   },
   {
    "id": "2026-12-22-nemotron-dory2-4b",
