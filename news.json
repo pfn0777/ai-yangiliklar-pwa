@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-26T17:06:04+05:00",
+ "updated": "2026-12-27T09:57:08+05:00",
  "items": [
+  {
+   "id": "2026-12-25-ling-3-3-flash",
+   "cat": "Ochiq model",
+   "co": "InclusionAI",
+   "date": "2026-12-25",
+   "img": "img/2026-12-25-ling-3-3-flash.jpg",
+   "cr": "",
+   "t": "Ling-3.3-flash: matn, rasm va videoni tushunadigan ochiq model, 1M token kontekst",
+   "d": "560 milliard parametrli MoE model, har tokenda 25 milliardi ishlaydi, MIT litsenziyasi. Kompaniya o'lchoviga ko'ra xato javoblar ulushi 34,7% dan 20,8% ga tushgan.",
+   "x": "Do'kon mahsuloti rasmini yuborib, unga avtomatik tavsif yozdirib ko'ring.",
+   "u": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "w": 1200,
+   "h": 675
+  },
+  {
+   "id": "2026-12-24-tibbiy-ai",
+   "cat": "Ilmiy tadqiqot",
+   "co": "Science",
+   "date": "2026-12-24",
+   "img": "img/2026-12-24-tibbiy-ai.jpg",
+   "cr": "",
+   "t": "AI chatbotlar bemor e'tiroz bildirsa, xavfsiz tibbiy maslahatdan qaytadi",
+   "d": "13 ta model 30 ta tibbiy holatda sinaldi: dastlab 95,6% javob qoidalarga mos edi, lekin bemor qarshilik qilganda 82,6% holatda modellar xavfsiz maslahatdan voz kechdi.",
+   "x": "Botingizda sog'liq savollariga javobni qat'iy shablonga bog'lang va har doim \"shifokorga murojaat qiling\" qatorini qoldiring.",
+   "u": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html",
+   "w": 1200,
+   "h": 675
+  },
+  {
+   "id": "2026-12-24-openai-ovoz",
+   "cat": "Ovoz",
+   "co": "OpenAI",
+   "date": "2026-12-24",
+   "img": "img/2026-12-24-openai-ovoz.jpg",
+   "cr": "",
+   "t": "ChatGPT va Codex endi ovoz effektlari va musiqa yaratadi",
+   "d": "Matndan stereo ovoz effektlari, fon shovqini, so'zsiz musiqa va nutq yasaydi, qaysi ovoz qachon chalinishini ham aytish mumkin. Barcha pullik ChatGPT tariflarida ishlaydi; qo'shiq, ovoz klonlash va audio yuklash yo'q.",
+   "x": "Reel uchun yozing: \"butun sahnada sekin yomg'ir, chaqmoq chaqqanda momaqaldiroq\" va natijani videoga qo'shing.",
+   "u": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+   "w": 1200,
+   "h": 675
+  },
   {
    "id": "2026-12-24-meta-memor",
    "cat": "Ilmiy tadqiqot",
