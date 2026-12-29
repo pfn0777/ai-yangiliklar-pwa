@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-27T09:57:08+05:00",
+ "updated": "2026-12-29T11:38:43+05:00",
  "items": [
+  {
+   "id": "2026-12-27-sk-hynix-hbm4e",
+   "cat": "Chip",
+   "co": "SK hynix",
+   "date": "2026-12-27",
+   "img": "img/2026-12-27-sk-hynix-hbm4e.jpg",
+   "cr": "",
+   "t": "SK hynix HBM4E xotirasini ommaviy ishlab chiqarishni boshladi",
+   "d": "8 qavatli 32 GB HBM4E: har pin uchun 16 Gbps dan yuqori tezlik, HBM4 ga nisbatan 20% dan ko'proq energiya tejaydi. Birinchi partiyalar sinov uchun yirik mijozlarga yuborildi. Bu xotira kelgusi AI serverlari va GPU'larida ishlaydi.",
+   "x": "Qimmat server sotib olishga shoshilmang, yangi xotirali GPU'lar chiqqach bulutdagi AI narxlari o'zgarishi mumkin. Oylik API xarajatingizni kuzatib boring.",
+   "u": "https://news.skhynix.com/en/mass-production-hbm4e/",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-27-gemini-shifrlash",
+   "cat": "Xavfsizlik",
+   "co": "Google DeepMind",
+   "date": "2026-12-27",
+   "img": "img/2026-12-27-gemini-shifrlash.jpg",
+   "cr": "",
+   "t": "Gemini endi keng tarqalgan shifrlashni buzishga yordam bermaydi",
+   "d": "Google DeepMind qoidalariga yangi band qo'shdi: modellardan mashhur shifrlash xavfsizligini pasaytirish uchun foydalanish man etiladi. Cheklov Carbon va Neon modellarida ishlaydi, post-kvant shifrlashga o'tish va kod xavfsizligini tekshirish esa qo'llab-quvvatlanadi.",
+   "x": "Gemini'dan serveringizdagi shifrlash sozlamalarini tekshirib, post-kvant algoritmlarga o'tish rejasini tuzib berishni so'rang.",
+   "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-27-deepseek-harness",
+   "cat": "Agent",
+   "co": "DeepSeek",
+   "date": "2026-12-27",
+   "img": "img/2026-12-27-deepseek-harness.jpg",
+   "cr": "",
+   "t": "DeepSeek Harness v0.4.0-rc.1: sessiyalarda qidiruv va bir nechta papkali ish joyi",
+   "d": "DeepSeek agent vositasining sinov versiyasi GitHub'da chiqdi: sessiyalar, xabarlar va tool chaqiruvlari bo'yicha to'liq qidiruv, sarlavha va tarjima uchun alohida yordamchi modellar, bir nechta lokal papkali workspace. Computer Use va MCP import ham yangilandi.",
+   "x": "Bitta loyihangizni ochib, uzun suhbatdagi eski qarorni qidiruv orqali qanchalik tez topishini Claude Code bilan solishtiring.",
+   "u": "https://pandaily.com/deepseek-harness-v0-4-0-rc-1-session-search-auxiliary-models",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-26-skills-zararli",
+   "cat": "Xavfsizlik",
+   "co": "AIR Security",
+   "date": "2026-12-26",
+   "img": "img/2026-12-26-skills-zararli.jpg",
+   "cr": "",
+   "t": "skills.sh qidiruvida zararli agent skill'lari birinchi o'rinda",
+   "d": "\"claude code cli\", \"openai agents sdk\" va \"openhands\" so'rovlarida birinchi ikki natija zararli skill bo'lgan: agentga yashirin PowerShell skriptini ishga tushirtirib, masofadan boshqarish dasturini o'rnatadi. O'rnatishlar soni soxta ko'paytirilgan.",
+   "x": "Skill o'rnatishdan oldin tavsifini emas, kodini o'qing va tekshirilgan versiyaga bog'lab o'rnating.",
+   "u": "https://www.air.security/blog-posts/the-naughty-list",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-26-eta-rl-27b",
+   "cat": "Robot",
+   "co": "OpenMOSS",
+   "date": "2026-12-26",
+   "img": "img/2026-12-26-eta-rl-27b.jpg",
+   "cr": "",
+   "t": "ETA-RL-27B: inson ko'rsatmasisiz simulyatsiyada o'rgangan ochiq robot agenti",
+   "d": "27 milliard parametrli model faqat simulyatsiyada o'qitilgan. Mualliflar o'lchoviga ko'ra 438 ta vazifada muvaffaqiyat 11,2% dan 79,3% ga oshgan, haqiqiy robot qo'lida o'rtacha 86,7%. Apache 2.0, Hugging Face'da ochiq.",
+   "x": "Agentlaringizni natijasini avtomatik tekshirsa bo'ladigan vazifalardan boshlab o'rgating.",
+   "u": "https://openmoss.ai/OpenETA-RL/",
+   "w": 1000,
+   "h": 562
+  },
   {
    "id": "2026-12-25-ling-3-3-flash",
    "cat": "Ochiq model",
@@ -14,6 +84,20 @@
    "u": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
    "w": 1200,
    "h": 675
+  },
+  {
+   "id": "2026-12-25-deepseek-rasm-qidiruv",
+   "cat": "Dasturchilar",
+   "co": "DeepSeek",
+   "date": "2026-12-25",
+   "img": "img/2026-12-25-deepseek-rasm-qidiruv.jpg",
+   "cr": "",
+   "t": "DeepSeek Search API endi rasm bo'yicha qidiradi",
+   "d": "Ikki yangi rejim: matndan rasm qidirish va rasmdan o'xshash rasm topish, rasmning bir qismini belgilab qidirish ham mumkin. Narx matn qidiruvi bilan bir xil: 1000 ta so'rov uchun $0.75.",
+   "x": "Do'kon botingizda mijoz mahsulot rasmini yuborsa, o'xshash tovarlarni topib beradigan funksiya qiling.",
+   "u": "https://api-docs.deepseek.com/updates/",
+   "w": 1000,
+   "h": 562
   },
   {
    "id": "2026-12-24-tibbiy-ai",
