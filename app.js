@@ -59,7 +59,7 @@ ${i.cr ? `<p class="credit">${esc(i.cr)}</p>` : ""}
     if (busy) return; busy = true;
     btn.classList.add("spin");
     try {
-      const res = await fetch("news.json", { cache: "no-store" });
+      const res = await fetch(`news.json?t=${Date.now()}`, { cache: "no-store" });
       if (!res.ok) throw new Error(res.status);
       const offline = res.headers.get("x-from-cache") === "1";
       const data = await res.json();

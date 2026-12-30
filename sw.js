@@ -1,5 +1,5 @@
 // AI yangiliklari service worker
-const VERSION = "v2-2026-12-24";
+const VERSION = "v3-2026-12-30";
 const SHELL = `shell-${VERSION}`;
 const DATA = "data";
 const IMAGES = "images";
