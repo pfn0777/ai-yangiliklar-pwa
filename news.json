@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-29T11:38:43+05:00",
+ "updated": "2026-12-30T09:14:07+05:00",
  "items": [
+  {
+   "id": "2026-12-29-kongress",
+   "cat": "Siyosat",
+   "co": "AQSh Kongressi",
+   "date": "2026-12-29",
+   "img": "img/2026-12-29-kongress.jpg",
+   "cr": "",
+   "t": "AI kompaniyalari rahbarlari 9-fevralda Kongressda guvohlik beradi",
+   "d": "Engadget yozishicha, Energetika va savdo qo'mitasi tinglovida Musk, Zuckerberg, Altman, Amodei va Pichai AI xavfsizligi bo'yicha savollarga javob beradi. Qo'mitaning bo'lajak raisi Frank Pallone AI uchun qoidalar o'rnatish Kongressning mas'uliyati ekanini aytdi.",
+   "x": "Tinglovni kuzatib boring: AQSh qoidalari OpenAI, Claude va Gemini API shartlariga, demak botlaringizga ham ta'sir qilishi mumkin.",
+   "u": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-29-gemini-kod",
+   "cat": "Xavfsizlik",
+   "co": "Google",
+   "date": "2026-12-29",
+   "img": "img/2026-12-29-gemini-kod.jpg",
+   "cr": "",
+   "t": "Hacker Rojdestvo kunlarida ikki Gemini modelining kodini o'g'irladi",
+   "d": "Google xabariga ko'ra, hujumchi xodimning hisob ma'lumotidagi zaiflik orqali sinov muhitiga kirib, Gemini 4 Hydrogen va Carbon kodining bir qismini olgan. Google modellar o'zgartirilmagan, foydalanuvchi ma'lumotlariga kirilmagan deydi.",
+   "x": "Server va GitHub hisoblaringizda ikki bosqichli kirishni yoqing, eski API kalitlarni almashtiring.",
+   "u": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-29-claude-maxfiylik",
+   "cat": "Maxfiylik",
+   "co": "Anthropic",
+   "date": "2026-12-29",
+   "img": "img/2026-12-29-claude-maxfiylik.jpg",
+   "cr": "",
+   "t": "Anthropic Claude ilovalaridan qurilma izlash kodini olib tashladi",
+   "d": "Dasturchi Windows'dagi Claude ilovasida 136 ta qurilma ma'lumotini yig'a oladigan modulni topdi. Anthropic bu 15-27 dekabrdagi firibgarlikka qarshi sinov bo'lganini, chatlar o'qilmaganini aytdi va kodni kompyuter hamda telefon ilovalaridan olib tashlayapti.",
+   "x": "Claude kompyuter ilovasini oxirgi versiyaga yangilang, shunda eski kod ham o'chadi.",
+   "u": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "id": "2026-12-28-bedrock-codex",
+   "cat": "Agent",
+   "co": "AWS",
+   "date": "2026-12-28",
+   "img": "img/2026-12-28-bedrock-codex.jpg",
+   "cr": "",
+   "t": "Bedrock Managed Agents: OpenAI Codex agenti endi AWS'da",
+   "d": "AWS OpenAI Codex agentini Amazon Bedrock'da boshqariladigan xizmat sifatida sinovga chiqardi: uzoq sessiyalar, subagentlar, MCP serverlari va SKILL.md skill'lari bilan. Sinov davrida alohida to'lov yo'q, faqat model va AWS resurslari uchun to'lanadi.",
+   "x": "GitHub'dagi openai-on-aws/bedrock-managed-agents misolidan boshlab, agentni o'z AWS hisobingizda ishga tushiring.",
+   "u": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+   "w": 1000,
+   "h": 562
+  },
   {
    "id": "2026-12-27-sk-hynix-hbm4e",
    "cat": "Chip",
