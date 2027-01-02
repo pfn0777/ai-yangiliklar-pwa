@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:19:18+05:00",
+ "updated": "2027-01-02T10:32:03+05:00",
  "items": [
   {
    "id": "2027-01-01-chip-eksport",
@@ -12,6 +12,34 @@
    "d": "Tramp qonunni imzolamasligini ham, veto qo'ymasligini ham aytgan, shuning uchun u 1-yanvar atrofida o'zi kuchga kiradi. Xitoy kompaniyalariga Nvidia Blackwell kabi ilg'or chiplarni sotishga litsenziya berilmaydi, har bir buzilish uchun jarima $1,2 mln gacha oshadi. 60 kun ichida bulut orqali foydalanishga ham qoida chiqishi kerak.",
    "x": "2027-yil boshida bulutdagi GPU ijarasi va AI API narxlarini kuzatib boring, ular o'zgarishi mumkin.",
    "u": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "id": "2026-12-31-grok-5-beta",
+   "cat": "Model",
+   "co": "SpaceXSI",
+   "date": "2026-12-31",
+   "img": "img/2026-12-31-grok-5-beta.jpg",
+   "cr": "Rasm: SpaceXSI e'lonidan (spacexsi.com)",
+   "t": "Grok 5 beta: 1,8 trillion parametrli model cheklangan sinovda",
+   "d": "grok.com orqali kirishga so'rov yuborsa bo'ladi. API standart narxi: 1 mln kirish tokeni $2, chiqish $6, beta davrida 50% arzon. Kompaniya ma'lumotiga ko'ra Artificial Analysis indeksida 60 ball (Claude Opus 5.6 da 65).",
+   "x": "API ruxsati bo'lsa, chegirma davrida botingizdagi so'rovlarni Grok 5 va hozirgi modelingizda narx va sifat bo'yicha solishtiring.",
+   "u": "https://spacexsi.com/news/grok-5",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "id": "2026-12-30-xing41-flash",
+   "cat": "Ochiq model",
+   "co": "China Telecom",
+   "date": "2026-12-30",
+   "img": "img/2026-12-30-xing41-flash.jpg",
+   "cr": "Rasm: Hugging Face model sahifasidan (huggingface.co)",
+   "t": "Xing4.1-Flash: kod va agentlar uchun 285B ochiq model",
+   "d": "Jami 285 mlrd parametr, har tokenga 17 mlrd faol, 1M token kontekst, Apache 2.0 litsenziyasi. Model kartasiga ko'ra Codex, OpenCode va Claude Code kabi agentlarda ishlaydi.",
+   "x": "Biror API provayderda paydo bo'lsa, kod yozishda arzonroq muqobil sifatida sinang, tijorat loyihasida ham ishlatsa bo'ladi.",
+   "u": "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
    "w": 1600,
    "h": 900
   },
@@ -96,6 +124,20 @@
    "d": "256 ta MTT S6000 chipi bitta tizimda: 610 PFLOPS hisoblash, 37 TB xotira. Kompaniya o'lchoviga ko'ra Kimi K3.1 Pro modelini Nvidia Blackwell NVL72 dan 6% tezroq o'qitadi, mustaqil test hali yo'q.",
    "x": "Lokal yoki ochiq model ishlatsangiz, 2027-yilda Nvidia'siz chiplardagi arzon bulut serverlari narxini solishtirib ko'ring.",
    "u": "https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/",
+   "w": 1600,
+   "h": 900
+  },
+  {
+   "id": "2026-12-29-meta-spacetimer",
+   "cat": "Video",
+   "co": "Meta",
+   "date": "2026-12-29",
+   "img": "img/2026-12-29-meta-spacetimer.jpg",
+   "cr": "Rasm: Meta Spacetimer demo kadrlari (facebookresearch.github.io)",
+   "t": "Spacetimer: Meta tayyor videoni yangi kamera burchagi bilan qayta yaratadi",
+   "d": "Model videoni yangi kamera yo'li va vaqt bo'yicha qayta chiqaradi: bullet time, to'xtatib davom ettirish, sekinlashtirish. 81 kadr, 480p. Vaznlar ochiq, lekin faqat notijorat tadqiqot uchun.",
+   "x": "Hugging Face sahifasidagi misollarni ko'rib, bullet time effekti AI bilan qanday qilinishini o'rganing.",
+   "u": "https://huggingface.co/facebook/spacetimer",
    "w": 1600,
    "h": 900
   },
